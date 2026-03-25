@@ -25,8 +25,12 @@ export async function bootstrap() {
 
   const port = Number(process.env.PORT ?? 3000);
   await app.listen(port);
+  console.log(`Application listening on port ${port}`);
 }
 
 if (require.main === module) {
-  void bootstrap();
+  bootstrap().catch((err) => {
+    console.error('Fatal error during bootstrap', err);
+    process.exit(1);
+  });
 }
