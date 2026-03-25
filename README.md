@@ -102,11 +102,10 @@ npm run build
 npm run start:prod
 ```
 
-Swagger:
+Swagger (API documentation):
 
-```text
-http://localhost:3000/api-docs
-```
+- **Production:** [https://primo-nestjs-encryption-service-production.up.railway.app/api-docs](https://primo-nestjs-encryption-service-production.up.railway.app/api-docs)
+- **Local:** `http://localhost:3000/api-docs`
 
 ## Run tests
 
